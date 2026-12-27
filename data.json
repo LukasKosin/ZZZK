@@ -1,0 +1,13 @@
+{
+  "categories": ["Místopis"],
+  "items": [
+    {
+      "id": "1",
+      "category": "Místopis",
+      "subCategory": "",
+      "path": "Místopis",
+      "answer": "Pernštejn",
+      "imageUrl": "https://lh3.googleusercontent.com/d/ID_OBRAZKU_1"
+    }
+  ]
+}
